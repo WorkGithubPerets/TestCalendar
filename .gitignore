@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Private planning/design artifacts
+docs/
+.gstack/
+.claude/
+.codex/
+CLAUDE.md
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.mobileprovision
+
+# Xcode local/user-generated files
+DerivedData/
+build/
+*.xcresult
+*.xcuserstate
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Local logs
+*.log
